@@ -8,10 +8,10 @@
   <link rel="apple-touch-icon" href="/favicon.png">
   <title>Kevin Kredit</title>
   <meta name="description" content="Kevin Kredit: software engineer working on security, software architecture, and AI safety.">
-  <script type="module" crossorigin src="/assets/index.html-DLCzP1OV.js"></script>
+  <script type="module" crossorigin src="/assets/index.html-CqCljpaI.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-BonPLR5H.js">
-  <link rel="stylesheet" crossorigin href="/assets/index-CEQMy5sI.css">
-  <link rel="stylesheet" crossorigin href="/assets/style-D6vOdjSn.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-CtjQdnv0.css">
+  <link rel="stylesheet" crossorigin href="/assets/style-CZlZS-rZ.css">
 </head>
 <body>
   <div id="scene"></div>
@@ -22,6 +22,7 @@
       <p class="tagline">Software engineer. Security, software architecture, AI safety.</p>
       <nav class="tabs">
         <a href="/">Home</a>
+        <a href="/#resume">Resume</a>
         <a href="/#thesis">Thesis</a>
         <a href="/#projects">Projects</a>
         <a href="/#ai-safety">AI Safety</a>
@@ -44,15 +45,93 @@
         Kodex is trying to fill that role.
       </p>
       <p>
-        My professional interests are security, software architecture, functional programming, and lightweight
-        formal methods. More recently I've been spending my free time on <a href="/#ai-safety">AI safety</a>,
-        especially verification technology and AI security.
+        Security and mission focus are my professional priorities. Historically I'm passionate about software architecture and functional programming, and though these are becoming decreasingly relevant to daily work, they still inform how I reason about and build systems. More recently I've been diving into <a href="/#ai-safety">AI safety</a>, especially verification technology and AI security.
       </p>
+
+      <h2>About me</h2>
+      <p>
+        Outside of work I listen to
+        <a href="https://podcasts.apple.com/us/podcast/dan-carlins-hardcore-history/id173001861">Hardcore History</a>,
+        run in the <a href="https://michiganoutbackrelay.com/">Michigan Outback Relay</a>, read great
+        <a href="https://en.wikipedia.org/wiki/East_of_Eden_(novel)">novels</a>, and play with my kids.
+        Feel free to reach me at knkredit60 at gmail dot com.
+      </p>
+
+      <h2>Favorite talks</h2>
+      <ul class="plain entries">
+        <li>
+          <span><a href="https://www.youtube.com/watch?v=SxdOUGdseq4">Simple Made Easy</a>, Rich Hickey</span>
+          <span class="detail">Why simple and easy are different things, and why simple is the one to choose.</span>
+        </li>
+        <li>
+          <span><a href="https://frontendmasters.com/courses/hardcore-js-v2/">Hardcore Functional Programming in JavaScript</a>, Brian Lonsdorf</span>
+          <span class="detail">Functional programming and architecture, taught for Frontend Masters.</span>
+        </li>
+        <li>
+          <span><a href="https://github.com/matthiasn/talk-transcripts/blob/master/Hickey_Rich/AreWeThereYet.md">Are We There Yet?</a>, Rich Hickey</span>
+          <span class="detail">The epochal time model used in Clojure, Elm, and Redux.</span>
+        </li>
+        <li>
+          <span><a href="https://www.hillelwayne.com/talks/distributed-systems-tlaplus/">Distributed Systems with TLA+</a>, Hillel Wayne</span>
+          <span class="detail">The usefulness of lightweight formal methods.</span>
+        </li>
+        <li>
+          <span><a href="https://www.youtube.com/watch?v=O8xLxNje30M">Close Loops and Opening Minds</a>, Colm MacCárthaigh</span>
+          <span class="detail">Control systems theory applied to web services.</span>
+        </li>
+      </ul>
+
+      <h2>Thesis</h2>
+      <div class="cards">
+        <div class="card">
+          <a class="shot figure duo" href="/#thesis">
+            <img src="/images/thesis/going-dark-argument-map.png" width="1200" height="1188" loading="lazy" alt="Argument map: boxes for claims about privacy, safety, and encryption, joined by green support arrows and red attack arrows, leading to the Going Dark conclusion.">
+            <img src="/images/thesis/ldawmsr-data-flow.png" width="1000" height="1491" loading="lazy" alt="Data flow diagram: keys and data moving between a phone's secure enclave, a law enforcement agency, and the device vendor, with trust boundaries drawn in red.">
+          </a>
+          <h3>Confronting Wicked Crypto</h3>
+          <p>My master's thesis, on encryption policy and exceptional access for law enforcement.</p>
+          <div class="links">
+            <a href="/#thesis">About the thesis</a>
+            <a href="/confronting-wicked-crypto/">Read it here</a>
+          </div>
+        </div>
+      </div>
+
+      <h2>Recent projects</h2>
+      <div class="cards pair">
+        <div class="card">
+          <a class="shot" href="/asi-possibility-space/"><img src="/images/asi-possibility-space.png" width="1200" height="630" loading="lazy" alt="ASI Possibility Space banner: an outcome bar running from extinction to flourishing"></a>
+          <h3>ASI Possibility Space</h3>
+          <p>An interactive tool for reasoning about AI futures.</p>
+          <div class="links">
+            <a href="/asi-possibility-space/">Open the tool</a>
+            <a href="/#ai-safety">More</a>
+          </div>
+        </div>
+        <div class="card">
+          <a class="shot pixel" href="https://kkredit.itch.io/spire"><img src="/images/spire.png" width="640" height="360" loading="lazy" alt="S.P.I.R.E. game world: a pixel-art village beside a dark sci-fi facility"></a>
+          <h3><span class="acronym">S.P.I.R.E.</span></h3>
+          <p>A puzzle game that teaches AI safety concepts.</p>
+          <div class="links">
+            <a href="https://kkredit.itch.io/spire">Play on itch.io</a>
+            <a href="/#ai-safety">More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tab" id="resume">
+      <div class="title-row">
+        <h1>Resume</h1>
+        <div class="buttons">
+          <a class="primary" href="/kevin-kredit-resume.pdf">PDF version</a>
+        </div>
+      </div>
 
       <h2>Accomplishments</h2>
       <ul>
         <li><strong>Key management.</strong> Took an AWS Nitro Enclave-rooted key management scheme from design to production to protect sensitive data.</li>
-        <li><strong>Authorization.</strong> Proposed, got approval for, and built a declarative, policy-driven authorization engine, much like <a href="https://www.cerbos.dev/">Cerbos</a> before Cerbos was generally available.</li>
+        <li><strong>Authorization.</strong> Proposed, won approval for, and built a declarative, policy-driven authorization engine, much like <a href="https://www.cerbos.dev/">Cerbos</a> before Cerbos was generally available.</li>
         <li><strong>Authentication.</strong> Designed and built a custom magic link sign-in scheme.</li>
         <li><strong>Organizational leadership.</strong> Seek out and debug organization-level problems so the whole team can deliver on its true goals.</li>
       </ul>
@@ -82,6 +161,21 @@
           <span><strong>Student Engineer, Avionics Systems</strong>, Boeing</span>
           <span class="when">Summer 2015</span>
           <span class="detail">Systems integration, requirements development, and lab testing.</span>
+        </li>
+      </ul>
+
+      <h2>Technologies</h2>
+      <ul class="plain entries">
+        <li>
+          <span><strong>Professional</strong></span>
+          <span class="detail">
+            Go, Protocol Buffers, and gRPC; Terraform; Vault; AWS, including Nitro Enclaves; Linux and Bash; Docker;
+            TypeScript; React; C; Python; database design; threat modeling; Semgrep; CI.
+          </span>
+        </li>
+        <li>
+          <span><strong>Academic and hobby</strong></span>
+          <span class="detail">TLA+; Alloy; Haskell; Rust; Elm; Clojure; Android and iOS.</span>
         </li>
       </ul>
 
@@ -302,7 +396,8 @@
     <section class="tab" id="projects">
       <h1>Projects</h1>
       <p>
-        A selection of side projects. The rest is on <a href="https://github.com/kkredit">GitHub</a>.
+        A selection of side projects. My AI safety projects are on the <a href="/#ai-safety">AI Safety</a> tab, and
+        the rest is on <a href="https://github.com/kkredit">GitHub</a>.
       </p>
 
       <h2>Security</h2>
@@ -343,20 +438,6 @@
         </li>
       </ul>
 
-      <h2>AI safety</h2>
-      <ul class="plain entries">
-        <li>
-          <span><a href="/asi-possibility-space/">ASI Possibility Space</a></span>
-          <span class="when">TypeScript</span>
-          <span class="detail">An interactive tool for reasoning about AI futures. <a href="https://github.com/kkredit/asi-possibility-space">Source</a></span>
-        </li>
-        <li>
-          <span><a class="acronym" href="https://kkredit.itch.io/spire">S.P.I.R.E.</a></span>
-          <span class="when">Godot</span>
-          <span class="detail">A puzzle game that teaches AI safety concepts. More on the <a href="/#ai-safety">AI Safety</a> tab.</span>
-        </li>
-      </ul>
-
       <h2>Tools</h2>
       <ul class="plain entries">
         <li>
@@ -372,7 +453,6 @@
     <div class="wrap">
       <span class="links">
         <a href="https://github.com/kkredit">GitHub</a>
-        <a href="https://scholarworks.gvsu.edu/theses/995/">Thesis on ScholarWorks</a>
       </span>
       <span class="credit lake">Scene inspired by <a href="https://duckduckgo.com/?q=grand+haven+state+park&amp;iar=images&amp;t=ffab&amp;iai=https%3A%2F%2Fs.yimg.com%2Fny%2Fapi%2Fres%2F1.2%2FtJFtpgZLiQ9JK8UEByqgyA--%2FYXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTcyMDtjZj13ZWJw%2Fhttps%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsider_articles_922%2Fd1980b5dbe163fc636e67c3cd1afd3c1">Grand Haven</a></span>
       <span class="credit sound">Scene inspired by <a href="https://duckduckgo.com/?t=ffab&amp;q=washington+mt+rainier&amp;ia=images&amp;iax=images&amp;iai=https%3A%2F%2Fwww.randalljhodges.com%2Fimages%2Fxl%2FM251-Sunset-Mt-Rainier-and-Eunice-Lake-from-Tolmie-Peak-Washington.jpg">Mount Rainier</a></span>
